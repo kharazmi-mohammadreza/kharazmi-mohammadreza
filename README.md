@@ -34,7 +34,7 @@ My programming foundations are still developing. I can read and inspect code, re
 
 ### Focus Areas
 
-- **AI Specialist:** Artificial Intelligence, LLMs, and AI-powered tools
+- **AI & LLMs:** Artificial Intelligence, large language models, and AI-powered tools
 - **AI-Assisted Software Development:** AI Agents, Retrieval-Augmented Generation (RAG), Python and automation
 - **Cybersecurity & Network Security:** network analysis, VPN, Kali Linux and security learning
 - Git, GitHub, and reproducible workflows
@@ -52,8 +52,8 @@ My programming foundations are still developing. I can read and inspect code, re
 
 | Project | Description | Link |
 |---------|-------------|------|
-| **University Smart Helpdesk (Bale)** | RAG salary & FAQ bot for university staff on Bale messenger | [View](https://github.com/kharazmi-mohammadreza/University-bale-bot) |
-| **University Smart Helpdesk (Telegram)** | RAG salary & FAQ bot for university staff on Telegram | [View](https://github.com/kharazmi-mohammadreza/university-telegram-bot) |
+| **University Smart Helpdesk (Bale)** | FAQ and configurable calculation assistant for university-oriented workflows on Bale | [View](https://github.com/kharazmi-mohammadreza/University-bale-bot) |
+| **University Smart Helpdesk (Telegram)** | FAQ and configurable calculation assistant for university-oriented workflows on Telegram | [View](https://github.com/kharazmi-mohammadreza/university-telegram-bot) |
 | **University Bot (Rubika)** | University smart helpdesk bot on Rubika | [View](https://github.com/kharazmi-mohammadreza/robika-university-bot) |
 
 ### Background
@@ -82,7 +82,7 @@ My learning path is hands-on, project-oriented, and supported by continuous expe
 
 ### حوزه‌های مورد علاقه و یادگیری
 
-- **هویت تخصصی:** هوش مصنوعی، مدل‌های زبانی بزرگ (LLM) و ابزارهای مبتنی بر AI
+- **هوش مصنوعی و مدل‌های زبانی:** مدل‌های زبانی بزرگ (LLM) و ابزارهای مبتنی بر AI
 - **توسعه نرم‌افزار با کمک AI:** عامل‌های هوشمند (AI Agents)، بازیابی تقویت‌شده با تولید (RAG)، پایتون و اتوماسیون
 - **امنیت سایبری و امنیت شبکه:** تحلیل شبکه، VPN، کالی لینوکس و یادگیری امنیت
 - گیت، گیت‌هاب و جریان‌های کاری قابل تکرار
@@ -100,8 +100,8 @@ My learning path is hands-on, project-oriented, and supported by continuous expe
 
 | پروژه | توضیح | لینک |
 |---------|--------|------|
-| **University Smart Helpdesk (Bale)** | ربات هوشمند حقوق و FAQ دانشگاه در پیام‌رسان بله | [مشاهده](https://github.com/kharazmi-mohammadreza/University-bale-bot) |
-| **University Smart Helpdesk (Telegram)** | ربات هوشمند حقوق و FAQ دانشگاه در تلگرام | [مشاهده](https://github.com/kharazmi-mohammadreza/university-telegram-bot) |
+| **University Smart Helpdesk (Bale)** | دستیار FAQ و محاسبات قابل پیکربندی برای فرایندهای دانشگاهی در پیام‌رسان بله | [مشاهده](https://github.com/kharazmi-mohammadreza/University-bale-bot) |
+| **University Smart Helpdesk (Telegram)** | دستیار FAQ و محاسبات قابل پیکربندی برای فرایندهای دانشگاهی در تلگرام | [مشاهده](https://github.com/kharazmi-mohammadreza/university-telegram-bot) |
 | **University Bot (Rubika)** | ربات هوشمند دانشگاه در روبیکا | [مشاهده](https://github.com/kharazmi-mohammadreza/robika-university-bot) |
 
 ### پیشینه
