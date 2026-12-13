@@ -1,17 +1,22 @@
 <!--
-  XWORAZMI | GitHub Profile
+  XWORAZMI | GitHub Profile — Mohammadreza Kharazmi
   Bilingual profile: English + Persian
+  Identity: AI Specialist · AI-Assisted Software Development · Cybersecurity & Network Security
 -->
 
 <div align="center">
 
-# XWORAZMI
+# Mohammadreza Kharazmi
 
-### AI Engineer & Cybersecurity Enthusiast
+### **XWORAZMI** · AI Specialist
 
-**AI Specialist · AI-Assisted Software Development · Cybersecurity**
+**AI Specialist · AI-Assisted Software Development · Cybersecurity & Network Security**
 
 *Designing systems, guiding AI-assisted development, and validating results.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-kharazmi--mohammadreza-181717?logo=github)](https://github.com/kharazmi-mohammadreza)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-XWORAZMI-FFD21E?logo=huggingface)](https://huggingface.co/XWORAZMI)
+[![Email](https://img.shields.io/badge/Email-kharazmi.mohammadreza%40yahoo.com-red?logo=yahoo)](mailto:kharazmi.mohammadreza@yahoo.com)
 
 </div>
 
@@ -21,7 +26,7 @@
 
 ### About Me
 
-I'm a self-directed learner focused on Artificial Intelligence, AI-assisted software development, and cybersecurity.
+I'm **Mohammadreza Kharazmi** — working under the brand **XWORAZMI** — a self-directed learner and practitioner focused on **Artificial Intelligence**, **AI-assisted software development**, and **cybersecurity & network security**.
 
 I work with AI tools as part of a structured development process: understanding requirements, planning architecture, designing project structure and workflows, reviewing generated code, and validating implementations through iterative testing.
 
@@ -29,13 +34,10 @@ My programming foundations are still developing. I can read and inspect code, re
 
 ### Focus Areas
 
-- Artificial Intelligence, LLMs, and AI-powered tools
-- AI Agents and Retrieval-Augmented Generation (RAG)
-- Python and automation
-- Cybersecurity and network security
-- Kali Linux and security learning
-- Git and GitHub
-- AI-assisted software development
+- **AI Specialist:** Artificial Intelligence, LLMs, and AI-powered tools
+- **AI-Assisted Software Development:** AI Agents, Retrieval-Augmented Generation (RAG), Python and automation
+- **Cybersecurity & Network Security:** network analysis, VPN, Kali Linux and security learning
+- Git, GitHub, and reproducible workflows
 
 ### How I Work
 
@@ -46,6 +48,18 @@ My programming foundations are still developing. I can read and inspect code, re
 5. Review code and inspect design decisions.
 6. Test behavior, investigate failures, and iterate.
 
+### Selected Work
+
+| Project | Description | Status |
+|---------|-------------|--------|
+| **University Smart Helpdesk** | University RAG helpdesk with source citations | Publishing… |
+| **Kharazmi Telegram Manager** | Service monitoring & management bot | Publishing… |
+| **CrisisVPN Telegram Bot** | VPN config distribution for crisis scenarios | Publishing… |
+| **KNTU Bot** | University bot for KNTU | Publishing… |
+| **AI Music Studio** | AI-powered music generation studio | Publishing… |
+
+*Repositories are being published to GitHub. Links will activate once public.*
+
 ### Background
 
 Alongside my professional experience in university administration, I am independently building practical skills in programming, artificial intelligence, and cybersecurity.
@@ -55,6 +69,8 @@ My learning path is hands-on, project-oriented, and supported by continuous expe
 ### Contact
 
 - Email: [kharazmi.mohammadreza@yahoo.com](mailto:kharazmi.mohammadreza@yahoo.com)
+- GitHub: [github.com/kharazmi-mohammadreza](https://github.com/kharazmi-mohammadreza)
+- Hugging Face: [huggingface.co/XWORAZMI](https://huggingface.co/XWORAZMI)
 
 ---
 
@@ -62,7 +78,7 @@ My learning path is hands-on, project-oriented, and supported by continuous expe
 
 ### درباره من
 
-من یادگیرنده‌ای خودآموز در حوزه هوش مصنوعی، توسعه نرم‌افزار با کمک هوش مصنوعی و امنیت سایبری هستم.
+من **محمدرضا خوارزمی** هستم — با برند **XWORAZMI** — یادگیرنده و کنشگر خودآموز در حوزه **هوش مصنوعی**، **توسعه نرم‌افزار با کمک هوش مصنوعی** و **امنیت سایبری و امنیت شبکه**.
 
 در فرایند توسعه، از ابزارهای هوش مصنوعی به‌صورت ساختارمند استفاده می‌کنم: تحلیل نیازمندی‌ها، طراحی معماری و ساختار پروژه، ترسیم نقشه راه و روند اجرا، بررسی کدهای تولیدشده و اعتبارسنجی خروجی از طریق آزمایش‌های تکرارشونده.
 
@@ -70,13 +86,10 @@ My learning path is hands-on, project-oriented, and supported by continuous expe
 
 ### حوزه‌های مورد علاقه و یادگیری
 
-- هوش مصنوعی، مدل‌های زبانی بزرگ (LLM) و ابزارهای مبتنی بر AI
-- عامل‌های هوشمند (AI Agents) و بازیابی تقویت‌شده با تولید (RAG)
-- پایتون و اتوماسیون
-- امنیت سایبری و امنیت شبکه
-- کالی لینوکس و یادگیری امنیت
-- گیت و گیت‌هاب
-- توسعه نرم‌افزار با کمک هوش مصنوعی
+- **هویت تخصصی:** هوش مصنوعی، مدل‌های زبانی بزرگ (LLM) و ابزارهای مبتنی بر AI
+- **توسعه نرم‌افزار با کمک AI:** عامل‌های هوشمند (AI Agents)، بازیابی تقویت‌شده با تولید (RAG)، پایتون و اتوماسیون
+- **امنیت سایبری و امنیت شبکه:** تحلیل شبکه، VPN، کالی لینوکس و یادگیری امنیت
+- گیت، گیت‌هاب و جریان‌های کاری قابل تکرار
 
 ### رویکرد من در توسعه
 
@@ -87,6 +100,18 @@ My learning path is hands-on, project-oriented, and supported by continuous expe
 ۵. بررسی کد و تحلیل تصمیم‌های طراحی  
 ۶. آزمایش، شناسایی خطاها و بهبود مرحله‌به‌مرحله  
 
+### کارهای برگزیده
+
+| پروژه | توضیح | وضعیت |
+|---------|--------|--------|
+| **University Smart Helpdesk** | سیستم کمک‌گوشی هوشمند دانشگاه با RAG و ارجاع منابع | در حال انتشار… |
+| **Kharazmi Telegram Manager** | ربات مدیریت و پایش سرویس‌ها | در حال انتشار… |
+| **CrisisVPN Telegram Bot** | توزیع کانفیگ VPN برای شرایط بحرانی | در حال انتشار… |
+| **KNTU Bot** | ربات دانشگاهی KNTU | در حال انتشار… |
+| **AI Music Studio** | استودیو تولید موسیقی با هوش مصنوعی | در حال انتشار… |
+
+*مخازن در حال انتشار به GitHub هستند. لینک‌ها پس از عمومی شدن فعال می‌شوند.*
+
 ### پیشینه
 
 در کنار تجربه حرفه‌ای در امور اداری دانشگاه، به‌صورت خودآموز در حال توسعه دانش و مهارت‌های عملی خود در برنامه‌نویسی، هوش مصنوعی و امنیت سایبری هستم.
@@ -96,11 +121,14 @@ My learning path is hands-on, project-oriented, and supported by continuous expe
 ### ارتباط
 
 - ایمیل: [kharazmi.mohammadreza@yahoo.com](mailto:kharazmi.mohammadreza@yahoo.com)
+- گیت‌هاب: [github.com/kharazmi-mohammadreza](https://github.com/kharazmi-mohammadreza)
+- Hugging Face: [huggingface.co/XWORAZMI](https://huggingface.co/XWORAZMI)
 
 ---
 
 <div align="center">
 
-**Learn continuously · Design thoughtfully · Build iteratively · Validate carefully**
+**Mohammadreza Kharazmi · XWORAZMI**  
+*Learn continuously · Design thoughtfully · Build iteratively · Validate carefully*
 
 </div>
