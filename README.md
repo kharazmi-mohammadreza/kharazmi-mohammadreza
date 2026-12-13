@@ -1,16 +1,16 @@
 <!--
   XWORAZMI | GitHub Profile — Mohammadreza Kharazmi
   Bilingual profile: English + Persian
-  Identity: AI Specialist · AI-Assisted Software Development · Cybersecurity & Network Security
+  Identity: AI-Assisted Software Developer | Python · AI Systems · Automation
 -->
 
 <div align="center">
 
 # Mohammadreza Kharazmi
 
-### **XWORAZMI** · AI Specialist
+### **XWORAZMI** · AI-Assisted Software Developer
 
-**AI Specialist · AI-Assisted Software Development · Cybersecurity & Network Security**
+**AI-Assisted Software Developer | Python · AI Systems · Automation**
 
 *Designing systems, guiding AI-assisted development, and validating results.*
 
@@ -50,14 +50,11 @@ My programming foundations are still developing. I can read and inspect code, re
 
 ### Selected Work
 
-| Project | Description | Status |
-|---------|-------------|--------|
-| **University Smart Helpdesk** | University RAG helpdesk with source citations | Publishing… |
-| **Kharazmi Telegram Manager** | Service monitoring & management bot | Publishing… |
-| **University Bot** | University bot | Publishing… |
-| **AI Music Studio** | AI-powered music generation studio | Publishing… |
-
-*Repositories are being published to GitHub. Links will activate once public.*
+| Project | Description | Link |
+|---------|-------------|------|
+| **University Smart Helpdesk (Bale)** | RAG salary & FAQ bot for university staff on Bale messenger | [View](https://github.com/kharazmi-mohammadreza/University-bale-bot) |
+| **University Smart Helpdesk (Telegram)** | RAG salary & FAQ bot for university staff on Telegram | [View](https://github.com/kharazmi-mohammadreza/university-telegram-bot) |
+| **University Bot (Rubika)** | University smart helpdesk bot on Rubika | [View](https://github.com/kharazmi-mohammadreza/robika-university-bot) |
 
 ### Background
 
@@ -101,14 +98,11 @@ My learning path is hands-on, project-oriented, and supported by continuous expe
 
 ### کارهای برگزیده
 
-| پروژه | توضیح | وضعیت |
-|---------|--------|--------|
-| **University Smart Helpdesk** | سیستم کمک‌گوشی هوشمند دانشگاه با RAG و ارجاع منابع | در حال انتشار… |
-| **Kharazmi Telegram Manager** | ربات مدیریت و پایش سرویس‌ها | در حال انتشار… |
-| **University Bot** | ربات دانشگاهی  | در حال انتشار… |
-| **AI Music Studio** | استودیو تولید موسیقی با هوش مصنوعی | در حال انتشار… |
-
-*مخازن در حال انتشار به GitHub هستند. لینک‌ها پس از عمومی شدن فعال می‌شوند.*
+| پروژه | توضیح | لینک |
+|---------|--------|------|
+| **University Smart Helpdesk (Bale)** | ربات هوشمند حقوق و FAQ دانشگاه در پیام‌رسان بله | [مشاهده](https://github.com/kharazmi-mohammadreza/University-bale-bot) |
+| **University Smart Helpdesk (Telegram)** | ربات هوشمند حقوق و FAQ دانشگاه در تلگرام | [مشاهده](https://github.com/kharazmi-mohammadreza/university-telegram-bot) |
+| **University Bot (Rubika)** | ربات هوشمند دانشگاه در روبیکا | [مشاهده](https://github.com/kharazmi-mohammadreza/robika-university-bot) |
 
 ### پیشینه
 
