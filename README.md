@@ -54,8 +54,7 @@ My programming foundations are still developing. I can read and inspect code, re
 |---------|-------------|--------|
 | **University Smart Helpdesk** | University RAG helpdesk with source citations | Publishing… |
 | **Kharazmi Telegram Manager** | Service monitoring & management bot | Publishing… |
-| **CrisisVPN Telegram Bot** | VPN config distribution for crisis scenarios | Publishing… |
-| **KNTU Bot** | University bot for KNTU | Publishing… |
+| **University Bot** | University bot | Publishing… |
 | **AI Music Studio** | AI-powered music generation studio | Publishing… |
 
 *Repositories are being published to GitHub. Links will activate once public.*
@@ -106,8 +105,7 @@ My learning path is hands-on, project-oriented, and supported by continuous expe
 |---------|--------|--------|
 | **University Smart Helpdesk** | سیستم کمک‌گوشی هوشمند دانشگاه با RAG و ارجاع منابع | در حال انتشار… |
 | **Kharazmi Telegram Manager** | ربات مدیریت و پایش سرویس‌ها | در حال انتشار… |
-| **CrisisVPN Telegram Bot** | توزیع کانفیگ VPN برای شرایط بحرانی | در حال انتشار… |
-| **KNTU Bot** | ربات دانشگاهی KNTU | در حال انتشار… |
+| **University Bot** | ربات دانشگاهی  | در حال انتشار… |
 | **AI Music Studio** | استودیو تولید موسیقی با هوش مصنوعی | در حال انتشار… |
 
 *مخازن در حال انتشار به GitHub هستند. لینک‌ها پس از عمومی شدن فعال می‌شوند.*
