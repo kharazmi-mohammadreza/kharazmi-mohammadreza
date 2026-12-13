@@ -52,9 +52,13 @@ My programming foundations are still developing. I can read and inspect code, re
 
 | Project | Description | Link |
 |---------|-------------|------|
-| **University Smart Helpdesk (Bale)** | FAQ and configurable calculation assistant for university-oriented workflows on Bale | [View](https://github.com/kharazmi-mohammadreza/University-bale-bot) |
-| **University Smart Helpdesk (Telegram)** | FAQ and configurable calculation assistant for university-oriented workflows on Telegram | [View](https://github.com/kharazmi-mohammadreza/university-telegram-bot) |
-| **University Bot (Rubika)** | University smart helpdesk bot on Rubika | [View](https://github.com/kharazmi-mohammadreza/robika-university-bot) |
+| **University Smart Helpdesk (Bale)** | Independent FAQ and configurable calculation assistant for higher-education workflows on Bale | [View](https://github.com/kharazmi-mohammadreza/University-bale-bot) |
+| **University Smart Helpdesk (Telegram)** | Independent FAQ and configurable calculation assistant for higher-education workflows on Telegram | [View](https://github.com/kharazmi-mohammadreza/university-telegram-bot) |
+| **University Bot (Rubika)** | Independent higher-education helpdesk bot on Rubika | [View](https://github.com/kharazmi-mohammadreza/robika-university-bot) |
+
+### Project Independence
+
+The University Smart Helpdesk projects are independently developed under **XWORAZMI** for general higher-education use. They are not affiliated with, sponsored by, or officially endorsed by any specific university. Publicly issued government rules and figures may be used as calculation inputs, with source, effective date, and scope documented.
 
 ### Background
 
